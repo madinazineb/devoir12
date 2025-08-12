@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculatrice">
+    <div id="affichage" class="affichage"></div>
+    <div class="boutons">
+      <button class="btn" onclick="effacer()">C</button>
+      <button class="btn" onclick="ajouter('%')">%</button>
+      <button class="btn" onclick="ajouter('/')">÷</button>
+      <button class="btn" onclick="ajouter('*')">×</button>
+
+      <button class="btn" onclick="ajouter('7')">7</button>
+      <button class="btn" onclick="ajouter('8')">8</button>
+      <button class="btn" onclick="ajouter('9')">9</button>
+      <button class="btn" onclick="ajouter('-')">−</button>
+
+      <button class="btn" onclick="ajouter('4')">4</button>
+      <button class="btn" onclick="ajouter('5')">5</button>
+      <button class="btn" onclick="ajouter('6')">6</button>
+      <button class="btn" onclick="ajouter('+')">+</button>
+
+      <button class="btn" onclick="ajouter('1')">1</button>
+      <button class="btn" onclick="ajouter('2')">2</button>
+      <button class="btn" onclick="ajouter('3')">3</button>
+      <button class="btn egal" onclick="calculer()">=</button>
+
+      <button class="btn zero" onclick="ajouter('0')">0</button>
+      <button class="btn" onclick="ajouter('.')">.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
